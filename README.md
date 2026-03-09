@@ -25,6 +25,6 @@ Desarrollado como challenge del programa **Oracle Next Education (ONE)** de Alur
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 **David Madrid** · Oracle Next Education (ONE) - Alura
